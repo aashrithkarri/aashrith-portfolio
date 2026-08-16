@@ -59,7 +59,7 @@ export const SkillsSection: React.FC = () => {
         </div>
 
         {/* Category Filter Tabs */}
-        <div className="flex flex-wrap items-center justify-center gap-2 mb-10">
+        <div className="flex flex-nowrap sm:flex-wrap items-center justify-start sm:justify-center gap-2 mb-10 overflow-x-auto pb-2 scrollbar-none max-w-full px-1">
           {categories.map((cat) => {
             const isActive = selectedCategory === cat;
             return (

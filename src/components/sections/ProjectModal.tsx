@@ -30,7 +30,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.9, y: 20 }}
           transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-          className="relative w-full max-w-2xl glass-panel-glow rounded-3xl border border-cyan-500/40 p-6 sm:p-8 text-white z-10 shadow-2xl bg-[#0d111e]/95 my-8"
+          className="relative w-full max-w-2xl max-h-[85vh] overflow-y-auto glass-panel-glow rounded-3xl border border-cyan-500/40 p-5 sm:p-8 text-white z-10 shadow-2xl bg-[#0d111e]/95 my-auto scrollbar-thin scrollbar-thumb-cyan-500/30"
         >
           {/* Close button */}
           <button

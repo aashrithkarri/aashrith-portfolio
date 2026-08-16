@@ -61,10 +61,10 @@ export const HeroSection: React.FC = () => {
             </p>
 
             {/* Action Buttons */}
-            <div className="flex flex-wrap items-center gap-3 pt-2">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-2">
               <a
                 href="#contact"
-                className="px-6 py-3.5 text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 via-sky-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 rounded-xl transition-all duration-300 shadow-lg shadow-cyan-500/30 hover:shadow-cyan-500/50 hover:scale-[1.02] flex items-center gap-2 group"
+                className="px-6 py-3.5 text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 via-sky-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 rounded-xl transition-all duration-300 shadow-lg shadow-cyan-500/30 hover:shadow-cyan-500/50 flex items-center justify-center gap-2 group"
               >
                 <Mail className="w-4 h-4" />
                 Get in Touch
@@ -73,7 +73,7 @@ export const HeroSection: React.FC = () => {
 
               <a
                 href="#projects"
-                className="px-6 py-3.5 text-sm font-semibold text-cyan-300 glass-panel hover:bg-cyan-500/10 border border-cyan-500/30 rounded-xl transition-all duration-300 flex items-center gap-2 shadow-sm hover:border-cyan-400"
+                className="px-6 py-3.5 text-sm font-semibold text-cyan-300 glass-panel hover:bg-cyan-500/10 border border-cyan-500/30 rounded-xl transition-all duration-300 flex items-center justify-center gap-2 shadow-sm hover:border-cyan-400"
               >
                 View Projects
               </a>
@@ -83,7 +83,7 @@ export const HeroSection: React.FC = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 download="Aashrith_Karri_Resume.pdf"
-                className="px-5 py-3.5 text-sm font-semibold text-gray-300 glass-panel hover:bg-cyan-500/10 border border-white/10 rounded-xl transition-all duration-300 flex items-center gap-2 hover:border-cyan-400 hover:text-cyan-300"
+                className="px-5 py-3.5 text-sm font-semibold text-gray-300 glass-panel hover:bg-cyan-500/10 border border-white/10 rounded-xl transition-all duration-300 flex items-center justify-center gap-2 hover:border-cyan-400 hover:text-cyan-300"
               >
                 <Download className="w-4 h-4 text-cyan-400" />
                 Download CV
